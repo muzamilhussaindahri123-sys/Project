@@ -1,0 +1,252 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    background:#fff;
+}
+
+/* ================= HEADER ================= */
+
+header{
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+
+    height:80px;
+
+    background:#e23744;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 8%;
+
+    z-index:1000;
+
+    transition:.4s;
+}
+
+.logo img{
+    width:180px;
+}
+
+header ul{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+header ul li a{
+
+    color:#fff;
+
+    text-decoration:none;
+
+    font-size:17px;
+
+    font-weight:500;
+
+    transition:.3s;
+}
+
+header ul li a:hover{
+
+    color:#ffe5e5;
+}
+
+
+/* ================= MAIN ================= */
+
+main{
+
+    margin-top:80px;
+
+    flex:1;
+
+    background:
+
+    linear-gradient(
+        rgba(0,0,0,.55),
+        rgba(0,0,0,.55)
+    ),
+
+    url("img/bg.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:100px 20px;
+
+    color:white;
+}
+
+main img{
+
+    width:280px;
+
+    margin-bottom:30px;
+
+    animation:float 3s ease-in-out infinite;
+}
+
+main p{
+
+    font-size:34px;
+
+    font-weight:600;
+
+    margin-bottom:40px;
+
+    max-width:900px;
+
+    line-height:1.4;
+}
+
+main input{
+
+    width:700px;
+
+    max-width:90%;
+
+    padding:18px 25px;
+
+    border:none;
+
+    border-radius:50px;
+
+    outline:none;
+
+    font-size:17px;
+
+    transition:.3s;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+}
+
+main input:focus{
+
+    transform:scale(1.03);
+
+    box-shadow:0 0 25px rgba(255,255,255,.4);
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+
+    background:#e23744;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+    font-size:15px;
+}
+
+/* ================= ANIMATION ================= */
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+.fade{
+
+opacity:0;
+
+transform:translateY(40px);
+
+transition:1s;
+}
+
+.show{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:768px){
+
+header{
+
+flex-direction:column;
+
+height:auto;
+
+padding:20px;
+}
+
+header ul{
+
+margin-top:15px;
+
+gap:20px;
+}
+
+.logo img{
+
+width:150px;
+}
+
+main img{
+
+width:180px;
+}
+
+main p{
+
+font-size:24px;
+}
+
+main input{
+
+width:95%;
+}
+
+}
